@@ -1,0 +1,38 @@
+button{
+    height: 70px;
+    width: 70px;
+    border: none;
+    border-radius: 50px;
+    background-color: skyblue;
+    color: wheat;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.keys{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    padding: 25px;
+}
+.calculator1{
+    width: 25rem;
+    height: 30rem;
+    background-color: black;
+}
+button:hover{
+    color: white;
+    background-color: aquamarine;
+}
+#display{
+    width: 20rem;
+    height: 50px;
+    background-color: rgb(91, 89, 89);
+    padding: 0px 20px;
+    margin-left: 15px;
+    margin-top: 5px;
+}
+input{
+    color:white;
+    font-size: 200%;
+}
